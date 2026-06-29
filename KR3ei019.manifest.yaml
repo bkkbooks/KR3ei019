@@ -1,0 +1,846 @@
+canonical_identifier: bkk:krp/KR3ei019/v1
+canonical_location: https://kanripo.org/bkk/KR3ei019/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 竹泉生女科集要
+  identifiers:
+    krp: KR3ei019
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei019.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei019_000.yaml, hash: 'sha256:e99adf01d6769ed2c3a732f394d2cee5c75f432a091882bf7cf3e823a042faab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei019_000.markers.yaml, hash: 'sha256:7df4530032a5598a1c3575006ce38e88d79a883d7ac65a5d14adb89633b01107'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 240
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d3.h1s1
+    span:
+    - front
+    - 240
+    - 434
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.h1s1
+    span:
+    - front
+    - 434
+    - 3377
+  label: 氣化次序說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8d14
+    span:
+    - front
+    - 847
+    - 3377
+  label: 調血下
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d4
+    span:
+    - front
+    - 985
+    - 1075
+  label: 血崩始見經多第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d5
+    span:
+    - front
+    - 1075
+    - 1199
+  label: 血崩屬之氣虛第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d6
+    span:
+    - front
+    - 1199
+    - 1285
+  label: 血崩屬之陰虛第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d7
+    span:
+    - front
+    - 1285
+    - 1634
+  label: 血崩屬之實熱第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d8
+    span:
+    - front
+    - 1634
+    - 2047
+  label: 血崩由於經沖血管第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d9
+    span:
+    - front
+    - 2047
+    - 2228
+  label: 血崩屬之房勞第六
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d10
+    span:
+    - front
+    - 2228
+    - 2349
+  label: 血崩由於房勞或氣衝血室所致第七
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d11
+    span:
+    - front
+    - 2349
+    - 2443
+  label: 血崩由於肝鬱第八
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d12
+    span:
+    - front
+    - 2443
+    - 2529
+  label: 產後血崩第九
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d13
+    span:
+    - front
+    - 2529
+    - 2618
+  label: 產後血崩第十
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d14
+    span:
+    - front
+    - 2618
+    - 2782
+  label: 血崩由於閃跌第十一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d15
+    span:
+    - front
+    - 2782
+    - 2857
+  label: 妊娠崩漏第十二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d16
+    span:
+    - front
+    - 2857
+    - 2939
+  label: 溲血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d17
+    span:
+    - front
+    - 2939
+    - 3060
+  label: 瀉血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d18
+    span:
+    - front
+    - 3060
+    - 3187
+  label: 嘔血
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d8.d14d19
+    span:
+    - front
+    - 3187
+    - 3377
+  label: 附白濁證
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 79
+  label: 自敘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.h1s1
+    span:
+    - body
+    - 79
+    - 5054
+  label: 天癸確論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5d26
+    span:
+    - body
+    - 1101
+    - 5054
+  label: 調經
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d4
+    span:
+    - body
+    - 1243
+    - 1477
+  label: 經水先期第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d5
+    span:
+    - body
+    - 1477
+    - 1665
+  label: 經水先期第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d6
+    span:
+    - body
+    - 1665
+    - 1849
+  label: 經水先期第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d7
+    span:
+    - body
+    - 1849
+    - 1959
+  label: 經水先期第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d8
+    span:
+    - body
+    - 1959
+    - 2146
+  label: 經水再至第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d9
+    span:
+    - body
+    - 2146
+    - 2314
+  label: 經水再至第六
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d10
+    span:
+    - body
+    - 2314
+    - 2439
+  label: 經水後期第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d11
+    span:
+    - body
+    - 2439
+    - 2522
+  label: 經水後期第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d12
+    span:
+    - body
+    - 2522
+    - 2598
+  label: 經水後期第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d13
+    span:
+    - body
+    - 2598
+    - 2675
+  label: 經水後期第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d14
+    span:
+    - body
+    - 2675
+    - 2757
+  label: 經水兩月一至第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d15
+    span:
+    - body
+    - 2757
+    - 3094
+  label: 經水兩月一至第六
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d16
+    span:
+    - body
+    - 3094
+    - 3288
+  label: 經水或先或後忽多忽少或來或斷時痛時止第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d17
+    span:
+    - body
+    - 3288
+    - 3509
+  label: 經水不調第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d18
+    span:
+    - body
+    - 3509
+    - 3828
+  label: 經水不調第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d19
+    span:
+    - body
+    - 3828
+    - 4000
+  label: 經水不調第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d20
+    span:
+    - body
+    - 4000
+    - 4079
+  label: 附節傅氏助仙湯方論第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d21
+    span:
+    - body
+    - 4079
+    - 4254
+  label: 經水逆行第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d22
+    span:
+    - body
+    - 4254
+    - 4383
+  label: 經水前每先逆行第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d23
+    span:
+    - body
+    - 4383
+    - 4488
+  label: 經水橫行旁流大腸第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d24
+    span:
+    - body
+    - 4488
+    - 4610
+  label: 經前腹痛第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d25
+    span:
+    - body
+    - 4610
+    - 4707
+  label: 經後少腹痛第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d26
+    span:
+    - body
+    - 4707
+    - 4832
+  label: 經前臍下痛泄淡黑水第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d27
+    span:
+    - body
+    - 4832
+    - 4992
+  label: 經前泄水第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d5.d26d28
+    span:
+    - body
+    - 4992
+    - 5054
+  label: 經水先期第一補
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.h1s1
+    span:
+    - body
+    - 5054
+    - 7525
+  label: 帶證總論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6d12
+    span:
+    - body
+    - 5444
+    - 7525
+  label: 治帶
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d4
+    span:
+    - body
+    - 5539
+    - 5685
+  label: 白帶第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d5
+    span:
+    - body
+    - 5685
+    - 5741
+  label: 白帶第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d6
+    span:
+    - body
+    - 5741
+    - 5889
+  label: 白帶第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d7
+    span:
+    - body
+    - 5889
+    - 6389
+  label: 白帶自臍中溢出第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d8
+    span:
+    - body
+    - 6389
+    - 6552
+  label: 青帶第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d9
+    span:
+    - body
+    - 6552
+    - 6611
+  label: 青帶第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d10
+    span:
+    - body
+    - 6611
+    - 6735
+  label: 青帶第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d11
+    span:
+    - body
+    - 6735
+    - 6904
+  label: 黃帶第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d12
+    span:
+    - body
+    - 6904
+    - 7000
+  label: 黃帶第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d13
+    span:
+    - body
+    - 7000
+    - 7130
+  label: 黑帶第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d14
+    span:
+    - body
+    - 7130
+    - 7238
+  label: 黑帶第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d15
+    span:
+    - body
+    - 7238
+    - 7368
+  label: 赤帶第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d6.d12d16
+    span:
+    - body
+    - 7368
+    - 7525
+  label: 赤帶第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.h1s1
+    span:
+    - body
+    - 7525
+    - 11303
+  label: 調血精義
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7d16
+    span:
+    - body
+    - 8222
+    - 11303
+  label: 調血上
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d4
+    span:
+    - body
+    - 8298
+    - 8416
+  label: 血瘀第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d5
+    span:
+    - body
+    - 8416
+    - 8475
+  label: 血瘀第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d6
+    span:
+    - body
+    - 8475
+    - 8527
+  label: 血瘀第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d7
+    span:
+    - body
+    - 8527
+    - 8768
+  label: 血瘀第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d8
+    span:
+    - body
+    - 8768
+    - 8860
+  label: 血瘀脈證第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d9
+    span:
+    - body
+    - 8860
+    - 9095
+  label: 血瘀脈證第六
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d10
+    span:
+    - body
+    - 9095
+    - 9278
+  label: 血瘀經閉第七
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d11
+    span:
+    - body
+    - 9278
+    - 9731
+  label: 血瘀歷久成血枯第八
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d12
+    span:
+    - body
+    - 9731
+    - 9943
+  label: 血瘀隨枯第九
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d13
+    span:
+    - body
+    - 9943
+    - 10138
+  label: 血枯屬之經閉第一
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d14
+    span:
+    - body
+    - 10138
+    - 10339
+  label: 血枯屬之經閉第二
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d15
+    span:
+    - body
+    - 10339
+    - 10564
+  label: 血枯第三
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d16
+    span:
+    - body
+    - 10564
+    - 10752
+  label: 血枯第四
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d17
+    span:
+    - body
+    - 10752
+    - 10804
+  label: 血枯傳為風消第五
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d18
+    span:
+    - body
+    - 10804
+    - 10973
+  label: 血枯傳為息奔第六
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d19
+    span:
+    - body
+    - 10973
+    - 11233
+  label: 血枯第七
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ei019_jc_000-d7.d16d20
+    span:
+    - body
+    - 11233
+    - 11303
+  label: 血枯第八
+  type: section
+  level: 3
+hash: sha256:5b140ad76fb5c551c1629678d107cc981125c5a3efe22a5e89456667318d5aaa
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

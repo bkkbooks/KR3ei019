@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei019_000.yaml, hash: 'sha256:e99adf01d6769ed2c3a732f394d2cee5c75f432a091882bf7cf3e823a042faab'}
+  - {seq: 0, filename: KR3ei019_000.yaml, hash: 'sha256:62a34d9eb74209bf6384b5cb4cc46d03558aca63fd2c39d45fa95f40043ba61f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei019_000.markers.yaml, hash: 'sha256:7df4530032a5598a1c3575006ce38e88d79a883d7ac65a5d14adb89633b01107'}
+  - {seq: 0, role: markers, filename: assets/KR3ei019_000.markers.yaml, hash: 'sha256:b548a315a12aa6fe9d621d4447ff32b870673db76b65b5a55a74490f47c6a75b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -840,7 +840,4 @@ table_of_contents:
   label: 血枯第八
   type: section
   level: 3
-hash: sha256:5b140ad76fb5c551c1629678d107cc981125c5a3efe22a5e89456667318d5aaa
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ed70e9534c3085e3ed4aeb9de37abb0095f595cf6a73660e3e1432e4d11d6fa0

@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei019/v1
 canonical_location: https://kanripo.org/bkk/KR3ei019/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 竹泉生女科集要
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei019_000.yaml, hash: 'sha256:62a34d9eb74209bf6384b5cb4cc46d03558aca63fd2c39d45fa95f40043ba61f'}
+  - {seq: 0, filename: KR3ei019_000.yaml, hash: 'sha256:361e5b849ec725cd078ff58fb2fe663758078751f673579b05be48e09537977f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei019_000.markers.yaml, hash: 'sha256:b548a315a12aa6fe9d621d4447ff32b870673db76b65b5a55a74490f47c6a75b'}
+  - {seq: 0, role: markers, filename: assets/KR3ei019_000.markers.yaml, hash: 'sha256:a7841ff8aed1a4e8becb6ed7ccfd490d360580bbe3c693d345ca59b183d019e9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -840,4 +840,7 @@ table_of_contents:
   label: 血枯第八
   type: section
   level: 3
-hash: sha256:ed70e9534c3085e3ed4aeb9de37abb0095f595cf6a73660e3e1432e4d11d6fa0
+hash: sha256:fda6afdf8bc05db2177354b8196be9230739f91bf0274a0f429c0dec2a205cfe
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

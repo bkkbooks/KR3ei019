@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ei019_000-jc.yaml, hash: 'sha256:62a34d9eb74209bf6384b5cb4cc46d03558aca63fd2c39d45fa95f40043ba61f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei019_000-jc.markers.yaml, hash: 'sha256:c4b87e69b2c18a3ca5f2b13c9a4c5e9f5e661f9a87ab58d462e1f0af087afe35'}
+  - {seq: 0, role: markers, filename: assets/KR3ei019_000-jc.markers.yaml, hash: 'sha256:96fdf37b22312021c079fb38080d37939bec501c02388a89a2988273b5151ff1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -840,4 +840,4 @@ table_of_contents:
   label: 血枯第八
   type: section
   level: 3
-hash: sha256:4ce43b83d771e7257e08039872467eb97aab41406b7b98b1422de42b302a2ee4
+hash: sha256:ffcaa04738c26931354b33fae8f9e5101e7b29d67302e12ba0a40f6321928d9a
